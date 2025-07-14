@@ -11,6 +11,15 @@
   "description": "",
   "dependencies": {
     "express": "^5.1.0",
+    "mongoose": "^8.16.3",
     "node": "^22.17.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahuljangrabca/Internships.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rahuljangrabca/Internships/issues"
+  },
+  "homepage": "https://github.com/rahuljangrabca/Internships#readme"
 }
