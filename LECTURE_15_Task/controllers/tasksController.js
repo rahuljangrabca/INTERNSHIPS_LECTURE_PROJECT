@@ -1,3 +1,4 @@
+const { normalize } = require('path');
 const Task = require('../models/Task');
 
 class TasksController {
@@ -24,11 +25,11 @@ class TasksController {
     this.tasks.push(newTask);
     res.status(201).json(newTask);
 }
-
+    
 
     // getAllTasks(req, res) {
     //     res.status(200).json(this.tasks);
-    // }
+    // }                      
 
     getAllTasks(req, res) {
     const { completed } = req.query;
@@ -79,4 +80,3 @@ class TasksController {
     }
 }
 
-module.exports = TasksController;
